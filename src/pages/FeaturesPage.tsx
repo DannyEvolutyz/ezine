@@ -8,8 +8,8 @@ const sections = [
   { id: "flipbooks", label: "Interactive Flipbooks" },
   { id: "ai-chat", label: "AI Chat & Summaries" },
   { id: "shelves", label: "Shelves" },
-  { id: "analytics", label: "Analytics" },
   { id: "share", label: "Sharing" },
+  { id: "analytics", label: "Analytics" },
 ];
 
 const scrollToSection = (id: string) => {
@@ -244,23 +244,6 @@ const features: Feature[] = [
     visual: <ShelvesMock />,
   },
   {
-    id: "analytics",
-    kicker: "Flipbook & Shelf Analytics",
-    title: "Know What Gets Read — Not Just What Gets Clicked.",
-    copy:
-      "Every flipbook and shelf includes built-in engagement analytics so you can measure content performance, spot drop-off points, and prove ROI.",
-    bullets: [
-      "Actionable Engagement KPIs: Monitor Views, Unique Readers, Total Reading Time, Avg. Pages Read, and Completion Rate.",
-      "Source Attribution: Compare Direct Link visits against From Shelves discovery to see where readers come from.",
-      "Audience & Time-Series Insights: Filter by custom date ranges and inspect country, device, and browser breakdowns.",
-      "One-Click CSV Export: Download clean CSV reports for leadership reviews or client reporting.",
-    ],
-    cta: { text: "See Analytics In Action", href: "/signup" },
-    secondary: { text: "Ask About Your Numbers", href: "/contact" },
-    visual: <AnalyticsMock />,
-    reverse: true,
-  },
-  {
     id: "share",
     kicker: "Sharing & Access Control",
     title: "One Click to Share. Full Control Over Who Reads.",
@@ -275,6 +258,23 @@ const features: Feature[] = [
     cta: { text: "Start Sharing", href: "/signup" },
     secondary: { text: "Talk To Us", href: "/contact" },
     visual: <ShareMock />,
+    reverse: true,
+  },
+  {
+    id: "analytics",
+    kicker: "Flipbook & Shelf Analytics",
+    title: "Know What Gets Read — Not Just What Gets Clicked.",
+    copy:
+      "Every flipbook and shelf includes built-in engagement analytics so you can measure content performance, spot drop-off points, and prove ROI.",
+    bullets: [
+      "Actionable Engagement KPIs: Monitor Views, Unique Readers, Total Reading Time, Avg. Pages Read, and Completion Rate.",
+      "Source Attribution: Compare Direct Link visits against From Shelves discovery to see where readers come from.",
+      "Audience & Time-Series Insights: Filter by custom date ranges and inspect country, device, and browser breakdowns.",
+      "One-Click CSV Export: Download clean CSV reports for leadership reviews or client reporting.",
+    ],
+    cta: { text: "See Analytics In Action", href: "/signup" },
+    secondary: { text: "Ask About Your Numbers", href: "/contact" },
+    visual: <AnalyticsMock />,
   },
 ];
 
